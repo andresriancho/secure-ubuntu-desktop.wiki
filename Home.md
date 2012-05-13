@@ -1,1 +1,1 @@
-Welcome to the secure-ubuntu-desktop wiki!
+Welcome to the secure-ubuntu-desktop wiki! The main information is available here: [Secure Ubuntu Desktop](https://github.com/andresriancho/secure-ubuntu-desktop/wiki/Secure-Ubuntu-Desktop)
