@@ -58,6 +58,8 @@ http://www.grounation.org/index.php?post/2008/07/04/8-how-to-use-a-tpm-with-linu
 ## Network
 * Change IP address network range of your local network to something uncommon like 10.9.4.0/24
 * Use a wired network
+* Set static ARP entries for the router/access point you've got at home and work (prevents ARP spoofing)
+ * arp -i eth0 -s 10.9.4.1 00:11:22:33:44:55
 * Regularly change your public IP address. Easily done with a script that performs a couple of HTTP requests to your modem before your desktop computer is shutdown.
 
 ## Lock desktop
