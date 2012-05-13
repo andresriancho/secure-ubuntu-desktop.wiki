@@ -1,3 +1,6 @@
+# Intro
+This is a list of tips and tricks you might apply to your laptop setup in order to make it more secure. 
+
 # Software
 
 ## BIOS
