@@ -1,0 +1,88 @@
+# Software
+
+## BIOS
+* Set a password
+* Disable boot from CD
+* Disable boot from Pendrive
+
+## Boot loader
+* TPM (requires a laptop with TPM support): TrustedGRUB (requires laptop with TPM)
+http://www.grounation.org/index.php?post/2008/07/04/8-how-to-use-a-tpm-with-linux
+
+## AppArmor
+* Enable the default configuration
+* Dropbox https://bugs.launchpad.net/ubuntu/+source/apparmor/+bug/811885
+* https://bazaar.launchpad.net/~apparmor-dev/apparmor-profiles/master/files/head:/ubuntu/
+* https://wiki.ubuntu.com/SecurityTeam/KnowledgeBase/AppArmorProfiles
+
+## dnscrypt
+* https://github.com/opendns/dnscrypt-proxy in combination with a DNS cache like unbound
+
+## Full disk encryption
+* (or) encrypted home directory if you’re worried about performance
+
+## Firewall
+
+## Chrome
+* Lastpass
+* HTTPS Everywhere from EFF
+* Ghostery
+* Disconnect
+* User-Agent Switcher
+* Choose Firefox in Windows, which is the most used browser according to https://panopticlick.eff.org 
+* Run the process under a different user as explained in https://grepular.com/Protecting_a_Laptop_from_Simple_and_Sophisticated_Attacks (Securing the Web browser section)
+* Setup startpage (https://startpage.com/) as your default search engine
+
+## Pidgin
+* OTR for encrypted chats
+
+## dropbox
+* Truecrypt
+
+## Sandboxing
+* Disposable VMWare to run applications from “low reputation sources”
+
+## GPG
+
+## Backup
+* Truecrypt
+
+## Macchanger
+* On boot change your mac addresses for all interfaces
+
+## Hardware you might not use:
+* Disable bluetooth
+* Disable firewire
+
+## Network
+* Change IP address network range of your local network to something uncommon like 10.9.4.0/24
+* Use a wired network
+* Regularly change your public IP address. Easily done with a script that performs a couple of HTTP requests to your modem before your desktop computer is shutdown.
+
+## Lock desktop
+* Screen saver that locks desktop after 5 minutes of idle time
+
+## Antivirus and related software:
+* rkhunter
+* http://afick.sourceforge.net/
+* clamav (useful?)
+
+# Services
+* Google two factor authentication
+* Paypal two factor authentication
+
+# Habits
+* Re-Install your workstation once every 8 months (useful?)
+* Change your passwords every month
+ * Ideally you’ll have to remember the LastPass and Linux user passwords only, so this shouldn’t be so terrible. 
+* If you’re supposed to access a specific IP address only through a proxy / tor; create an iptables rule to DENY all traffic to that host.
+* Use different users for each service and web application 
+
+# Hardware
+
+* 3M Privacy Filter for 14.1 Inch Standard Laptop (PF14.1)
+
+# Paranoid
+* Tor Browser Bundle
+* Tor IM Browser Bundle
+ * For encrypted and private (won’t know your IP) chat
