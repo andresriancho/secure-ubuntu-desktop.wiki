@@ -39,16 +39,14 @@ http://www.grounation.org/index.php?post/2008/07/04/8-how-to-use-a-tpm-with-linu
 ## Pidgin
 * OTR for encrypted chats
 
-## dropbox
-* Truecrypt
+## Truecrypt
+* If you decide to use dropbox, create a truecrypt disk and sync that file only. Real content should be hidden from dropbox
+* Backups need to be encrypted
 
 ## Sandboxing
-* Disposable VMWare to run applications from “low reputation sources”
+* Disposable virtual OS (VMware, Qemu or similar) to run applications from “low reputation sources”
 
 ## GPG
-
-## Backup
-* Truecrypt
 
 ## Macchanger
 * On boot change your mac addresses for all interfaces
