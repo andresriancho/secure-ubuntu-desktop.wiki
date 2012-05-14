@@ -59,6 +59,7 @@ http://www.grounation.org/index.php?post/2008/07/04/8-how-to-use-a-tpm-with-linu
 
 ## Lock desktop
 * Screen saver that locks desktop after 5 minutes of idle time
+* Disable guest account
 
 ## Antivirus and related software:
 * rkhunter
