@@ -18,13 +18,8 @@ http://www.grounation.org/index.php?post/2008/07/04/8-how-to-use-a-tpm-with-linu
 * https://bazaar.launchpad.net/~apparmor-dev/apparmor-profiles/master/files/head:/ubuntu/
 * https://wiki.ubuntu.com/SecurityTeam/KnowledgeBase/AppArmorProfiles
 
-## dnscrypt
-* https://github.com/opendns/dnscrypt-proxy in combination with a DNS cache like unbound
-
 ## Full disk encryption
 * (or) encrypted home directory if you’re worried about performance
-
-## Firewall
 
 ## Chrome
 * Lastpass
@@ -61,6 +56,8 @@ http://www.grounation.org/index.php?post/2008/07/04/8-how-to-use-a-tpm-with-linu
 * Set static ARP entries for the router/access point you've got at home and work (prevents ARP spoofing)
  * arp -i eth0 -s 10.9.4.1 00:11:22:33:44:55
 * Regularly change your public IP address. Easily done with a script that performs a couple of HTTP requests to your modem before your desktop computer is shutdown.
+* [dnscrypt](https://github.com/opendns/dnscrypt-proxy) in combination with a DNS cache like unbound
+* IPTables firewall
 
 ## Lock desktop
 * Screen saver that locks desktop after 5 minutes of idle time
