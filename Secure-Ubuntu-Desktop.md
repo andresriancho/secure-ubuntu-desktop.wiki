@@ -43,9 +43,6 @@ http://www.grounation.org/index.php?post/2008/07/04/8-how-to-use-a-tpm-with-linu
 
 ## GPG
 
-## Macchanger
-* On boot change your mac addresses for all interfaces
-
 ## Hardware you might not use:
 * Disable bluetooth
 * Disable firewire
@@ -58,6 +55,7 @@ http://www.grounation.org/index.php?post/2008/07/04/8-how-to-use-a-tpm-with-linu
 * Regularly change your public IP address. Easily done with a script that performs a couple of HTTP requests to your modem before your desktop computer is shutdown.
 * [dnscrypt](https://github.com/opendns/dnscrypt-proxy) in combination with a DNS cache like unbound
 * IPTables firewall
+* Use macchanger to change the mac addresses for all interfaces on each boot
 
 ## Lock desktop
 * Screen saver that locks desktop after 5 minutes of idle time
