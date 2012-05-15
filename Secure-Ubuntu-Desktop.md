@@ -23,11 +23,13 @@ http://www.grounation.org/index.php?post/2008/07/04/8-how-to-use-a-tpm-with-linu
 
 ## Chrome
 * Lastpass
+ * Make sure to set the password generator to more than 14 alnum+special chars.
+ * If you're using Google's two factor authentication you might be interested to know that LastPass can use that in the authentication process.
 * HTTPS Everywhere from EFF
 * Ghostery
 * Disconnect
 * User-Agent Switcher
-* Choose Firefox in Windows, which is the most used browser according to https://panopticlick.eff.org 
+ * Choose Firefox in Windows, which is the most used browser according to https://panopticlick.eff.org 
 * Run the process under a different user as explained in https://grepular.com/Protecting_a_Laptop_from_Simple_and_Sophisticated_Attacks (Securing the Web browser section)
 * Setup startpage (https://startpage.com/) as your default search engine
 
