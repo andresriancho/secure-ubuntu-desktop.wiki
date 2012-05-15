@@ -78,7 +78,8 @@ In all cases truecrypt hidden volumes are recommended. Use the main volume for s
 * Change your passwords every month
  * Ideally you’ll have to remember the LastPass and Linux user passwords only, so this shouldn’t be so terrible. 
 * If you’re supposed to access a specific IP address only through a proxy / tor; create an iptables rule to DENY all traffic to that host.
-* Use different users for each service and web application 
+* Use different users for each service and web application
+* During your laptop installation, choose a generic hostname and username. Your shell prompt should look as generic as possible (ie. user@laptop:~$). This will partially avoid tracking based on those variables.
 
 # Hardware
 
