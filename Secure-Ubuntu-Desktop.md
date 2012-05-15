@@ -35,7 +35,8 @@ http://www.grounation.org/index.php?post/2008/07/04/8-how-to-use-a-tpm-with-linu
 * OTR for encrypted chats
 
 ## Truecrypt
-* If you decide to use dropbox, create a truecrypt disk and sync that file only. Real content should be hidden from dropbox
+In all cases truecrypt hidden volumes are recommended. Use the main volume for storing private pictures and the hidden volume for the real information you want to keep.
+* If you decide to use dropbox, create a truecrypt disk and sync that file only. Real content should be hidden from dropbox.
 * Backups need to be encrypted
 
 ## Sandboxing
