@@ -4,9 +4,10 @@ This is a list of tips and tricks you might apply to your laptop setup in order 
 # Software
 
 ## BIOS
-* Set a password
 * Disable boot from CD
 * Disable boot from Pendrive
+* Some laptops provide a utility to lock a hard disk with a password. These passwords are not the same as BIOS passwords. Set this password to prevent access to the hard-disk.
+* Set a password for BIOS access
 
 ## Boot loader
 * TPM (requires a laptop with TPM support): TrustedGRUB (requires laptop with TPM)
@@ -54,6 +55,7 @@ In all cases truecrypt hidden volumes are recommended. Use the main volume for s
 ## Hardware you might not use:
 * Disable bluetooth
 * Disable firewire
+* Only enable USB after successful login (need confirmation on how this is done).
 
 ## Network
 * Change IP address network range of your local network to something uncommon like 10.9.4.0/24
