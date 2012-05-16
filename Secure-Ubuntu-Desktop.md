@@ -49,6 +49,7 @@ In all cases truecrypt hidden volumes are recommended. Use the main volume for s
 * Recommended tools are Thunderbird and Enigmail. In order to make your Thunderbird secure follow these steps:
  * “Tools > Options > Advanced > Encryption > Security Devices > Enable FIPS”
  * “Tools > Options > Privacy > Passwords”, choose “Use a master password to encrypt stored passwords”. You will then be prompted to choose a Master Password.
+ * There are some methods to make your profile secure which are documented in mozilla's knowledge base article [Protecting the contents of the profile](http://kb.mozillazine.org/Protecting_the_contents_of_the_profile_-_mail)
 
 ## Hardware you might not use:
 * Disable bluetooth
