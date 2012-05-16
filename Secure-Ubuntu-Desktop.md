@@ -45,6 +45,10 @@ In all cases truecrypt hidden volumes are recommended. Use the main volume for s
 * Disposable virtual OS (VMware, Qemu or similar) to run applications from “low reputation sources”
 
 ## GPG
+* Generate the longest (bits) keys available
+* Recommended tools are Thunderbird and Enigmail. In order to make your Thunderbird secure follow these steps:
+ * “Tools > Options > Advanced > Encryption > Security Devices > Enable FIPS”
+ * “Tools > Options > Privacy > Passwords”, choose “Use a master password to encrypt stored passwords”. You will then be prompted to choose a Master Password.
 
 ## Hardware you might not use:
 * Disable bluetooth
