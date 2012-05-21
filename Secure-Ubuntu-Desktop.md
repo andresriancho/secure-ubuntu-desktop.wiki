@@ -66,6 +66,7 @@ In all cases truecrypt hidden volumes are recommended. Use the main volume for s
 * [dnscrypt](https://github.com/opendns/dnscrypt-proxy) in combination with a DNS cache like unbound
 * IPTables firewall
 * Use macchanger to change the mac addresses for all interfaces on each boot
+* Use arpwatch (apt-get install arpwatch) to detect ARP spoofing attacks. TODO: Create a script that parses the arpwatch messages in syslog and shows them via libnotify.
 
 ## Lock desktop
 * Screen saver that locks desktop after 5 minutes of idle time
