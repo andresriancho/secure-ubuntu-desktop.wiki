@@ -70,7 +70,7 @@ In all cases truecrypt hidden volumes are recommended. Use the main volume for s
 
 ## Lock desktop
 * Screen saver that locks desktop after 5 minutes of idle time
-* Disable guest account
+* [Disable guest account](http://www.ubuntugeek.com/ubuntu-tiphow-to-disable-guest-account-in-ubuntu-12-04precise.html)
 
 ## Antivirus and related software:
 * rkhunter
