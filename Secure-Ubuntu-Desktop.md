@@ -81,6 +81,9 @@ In all cases truecrypt hidden volumes are recommended. Use the main volume for s
 * Google two factor authentication
 * Paypal two factor authentication
 
+# Privacy
+* Remove Amazon desktop search
+
 # Habits
 * Re-Install your workstation once every 8 months (useful?)
 * Change your passwords every month
