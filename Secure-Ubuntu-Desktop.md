@@ -11,7 +11,8 @@ This is a list of tips and tricks you might apply to your laptop setup in order 
 
 ## Boot loader
 * TPM (requires a laptop with TPM support): TrustedGRUB (requires laptop with TPM)
-http://www.grounation.org/index.php?post/2008/07/04/8-how-to-use-a-tpm-with-linux
+https://web.archive.org/web/20141221071438/http://www.grounation.org/index.php?post/2008/07/04/8-how-to-use-a-tpm-with-linux
+~~http://www.grounation.org/index.php?post/2008/07/04/8-how-to-use-a-tpm-with-linux~~
 
 ## AppArmor
 * Enable the default configuration
